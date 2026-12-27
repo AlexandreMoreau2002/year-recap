@@ -4,7 +4,7 @@
 
 - Claude Code connecté à ton compte
 - Un dossier vide pour les essais
-- Le plugin year-recap ajouté depuis le gestionnaire de plugins de Claude Code (marketplace `AlexandreMoreau2002/year-recap`, ou le chemin local du dépôt)
+- Le plugin year-recap activé
 
 ## Scénarios
 

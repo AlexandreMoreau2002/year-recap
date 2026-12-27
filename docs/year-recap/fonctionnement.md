@@ -49,7 +49,7 @@ Le document porte une ligne d'état, par exemple « étape 3 terminée ». C'est
 | `skills/recap/references/template.md` | Le modèle du document final |
 | `skills/checkin/SKILL.md` | Le point trimestriel |
 | `.claude-plugin/plugin.json` | La carte d'identité du plugin |
-| `.claude-plugin/marketplace.json` | L'étagère qui permet de l'installer depuis GitHub |
+| `.claude-plugin/marketplace.json` | L'étagère qui présente le plugin sur GitHub |
 
 ## Ce que le plugin ne fait pas
 
