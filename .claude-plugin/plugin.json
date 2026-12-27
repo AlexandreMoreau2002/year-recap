@@ -1,0 +1,13 @@
+{
+  "name": "year-recap",
+  "version": "1.0.0",
+  "description": "A guided year in review built around the question most reviews skip: did you enjoy it? Look back with your own notes and numbers, pick a direction, and leave with three goals at most.",
+  "author": {
+    "name": "Alexandre Moreau",
+    "url": "https://github.com/AlexandreMoreau2002"
+  },
+  "homepage": "https://github.com/AlexandreMoreau2002/year-recap",
+  "repository": "https://github.com/AlexandreMoreau2002/year-recap",
+  "license": "MIT",
+  "keywords": ["year-in-review", "annual-review", "retrospective", "goals", "life-planning", "reflection"]
+}

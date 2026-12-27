@@ -1,0 +1,16 @@
+{
+  "name": "year-recap",
+  "owner": {
+    "name": "Alexandre Moreau"
+  },
+  "metadata": {
+    "description": "Year Recap, a guided year in review for Claude"
+  },
+  "plugins": [
+    {
+      "name": "year-recap",
+      "source": "./",
+      "description": "A guided year in review built around the question most reviews skip: did you enjoy it?"
+    }
+  ]
+}
