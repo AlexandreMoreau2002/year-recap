@@ -4,15 +4,7 @@
 
 - Claude Code connecté à ton compte
 - Un dossier vide pour les essais
-
-Installation depuis GitHub (une fois le dépôt public) :
-
-```
-/plugin marketplace add AlexandreMoreau2002/year-recap
-/plugin install year-recap@year-recap
-```
-
-Avant publication, remplace l'adresse par le chemin local du dépôt.
+- Le plugin year-recap ajouté depuis le gestionnaire de plugins de Claude Code (marketplace `AlexandreMoreau2002/year-recap`, ou le chemin local du dépôt)
 
 ## Scénarios
 

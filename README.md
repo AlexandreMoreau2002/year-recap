@@ -6,20 +6,11 @@ Year Recap is a Claude plugin that interviews you, one question at a time, and l
 
 *[Version française plus bas](#en-français)*
 
-## Install
+## Getting started
 
-In Claude Code:
+In Claude Code, open the plugin manager, add the marketplace `AlexandreMoreau2002/year-recap`, then choose **year-recap** in the list.
 
-```
-/plugin marketplace add AlexandreMoreau2002/year-recap
-/plugin install year-recap@year-recap
-```
-
-Then start:
-
-```
-/year-recap:recap
-```
+Then start your review with `/year-recap:recap`.
 
 ## What you get
 
@@ -64,7 +55,7 @@ The enjoyment question is mine.
 
 **As-tu pris du plaisir cette année ?** Year Recap te guide dans ton bilan de l'année, une question à la fois. Il part de tes notes et de tes chiffres si tu en as, cherche ce qui t'a donné ou privé de plaisir, t'aide à choisir une direction, puis trois objectifs au maximum.
 
-Installe-le avec les deux commandes ci-dessus, puis lance `/year-recap:recap`. Il te répond en français et enregistre ton bilan dans ton app de notes ou dans un fichier Markdown.
+Dans Claude Code, ouvre le gestionnaire de plugins, ajoute la marketplace `AlexandreMoreau2002/year-recap` et choisis **year-recap**. Lance ensuite `/year-recap:recap`. Il te répond en français et enregistre ton bilan dans ton app de notes ou dans un fichier Markdown.
 
 ## License
 
